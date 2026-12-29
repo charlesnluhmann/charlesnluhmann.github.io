@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Side Projects — Charles Luhmann</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body id="top">
+  <header class="site-header">
+    <a href="/" class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>Charles Luhmann</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="/#projects">Projects</a>
+      <a href="/side/" aria-current="page">Side</a>
+      <a href="/about/">About</a>
+      <a href="/connect/">Connect</a>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <h1 class="page-title">Recreational Side Projects</h1>
+    <p class="page-subtitle">Self-initiated graphics, experiments, and personal builds made for fun or for friends.</p>
+
+    <section class="side-grid" aria-label="Side projects gallery">
+      <button type="button" class="side-tile" data-lightbox-item data-src="/assets/placeholder.svg" data-title="Side Project 01" data-caption="One-line note about this piece." data-url="https://example.com">
+        <img src="/assets/placeholder.svg" alt="Side Project 01">
+        <span class="side-caption-bar"><span>Side Project 01</span><span class="mono">2026</span></span>
+      </button>
+
+      <button type="button" class="side-tile" data-lightbox-item data-src="/assets/placeholder.svg" data-title="Side Project 02" data-caption="One-line note about this piece." data-url="">
+        <img src="/assets/placeholder.svg" alt="Side Project 02">
+        <span class="side-caption-bar"><span>Side Project 02</span><span class="mono">2026</span></span>
+      </button>
+
+      <button type="button" class="side-tile" data-lightbox-item data-src="/assets/placeholder.svg" data-title="Side Project 03" data-caption="One-line note about this piece." data-url="">
+        <img src="/assets/placeholder.svg" alt="Side Project 03">
+        <span class="side-caption-bar"><span>Side Project 03</span><span class="mono">2026</span></span>
+      </button>
+
+      <button type="button" class="side-tile" data-lightbox-item data-src="/assets/placeholder.svg" data-title="Side Project 04" data-caption="One-line note about this piece." data-url="">
+        <img src="/assets/placeholder.svg" alt="Side Project 04">
+        <span class="side-caption-bar"><span>Side Project 04</span><span class="mono">2025</span></span>
+      </button>
+
+      <button type="button" class="side-tile" data-lightbox-item data-src="/assets/placeholder.svg" data-title="Side Project 05" data-caption="One-line note about this piece." data-url="">
+        <img src="/assets/placeholder.svg" alt="Side Project 05">
+        <span class="side-caption-bar"><span>Side Project 05</span><span class="mono">2025</span></span>
+      </button>
+
+      <button type="button" class="side-tile" data-lightbox-item data-src="/assets/placeholder.svg" data-title="Side Project 06" data-caption="One-line note about this piece." data-url="">
+        <img src="/assets/placeholder.svg" alt="Side Project 06">
+        <span class="side-caption-bar"><span>Side Project 06</span><span class="mono">2025</span></span>
+      </button>
+
+      <button type="button" class="side-tile" data-lightbox-item data-src="/assets/placeholder.svg" data-title="Side Project 07" data-caption="One-line note about this piece." data-url="">
+        <img src="/assets/placeholder.svg" alt="Side Project 07">
+        <span class="side-caption-bar"><span>Side Project 07</span><span class="mono">2024</span></span>
+      </button>
+
+      <button type="button" class="side-tile" data-lightbox-item data-src="/assets/placeholder.svg" data-title="Side Project 08" data-caption="One-line note about this piece." data-url="">
+        <img src="/assets/placeholder.svg" alt="Side Project 08">
+        <span class="side-caption-bar"><span>Side Project 08</span><span class="mono">2024</span></span>
+      </button>
+    </section>
+  </main>
+
+  <dialog id="lightbox" class="lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox-top">
+      <span id="lightbox-counter" class="mono">01 / 08</span>
+      <div class="lightbox-controls">
+        <button type="button" class="icon-btn" data-lb-prev aria-label="Previous project">← Prev</button>
+        <button type="button" class="icon-btn" data-lb-next aria-label="Next project">Next →</button>
+        <button type="button" class="icon-btn" data-lb-close>Close [ESC]</button>
+      </div>
+    </div>
+    <div class="lightbox-stage">
+      <img id="lightbox-img" src="" alt="">
+    </div>
+    <div class="lightbox-footer">
+      <div>
+        <h3 id="lightbox-title"></h3>
+        <p id="lightbox-caption"></p>
+      </div>
+      <a id="lightbox-link" class="btn lightbox-link" target="_blank" rel="noopener noreferrer" hidden>View Project ↗</a>
+    </div>
+  </dialog>
+
+  <footer class="site-footer mono">
+    <span>© 2027 Charles Luhmann</span>
+    <a href="#top">Back to Top ↑</a>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
